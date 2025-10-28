@@ -1,0 +1,33 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+artifacts
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# MacOS
+.DS_Store
+
+# OpenZeppelin
+.openzeppelin/
+
+# Temporary analysis files
+*-flattened.sol
+check-*.js
+mythril-*.md
+mythril-*.txt
+slither-*.txt
